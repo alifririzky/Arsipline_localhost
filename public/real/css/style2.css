@@ -1,0 +1,91 @@
+.login-bg {
+  background: url(".../real/img//copy-1.png");
+  background-size: cover;
+}
+
+.bg-prim {
+  /* background-color: #4e73df !important */
+  background-image: url("../img/copy-1.png");
+  background-size: cover;
+  /* Mengisi seluruh area background */
+}
+
+.text-judul-lo {
+  font-size: 14px;
+  /* Ganti dengan ukuran font yang diinginkan */
+  font-family: Impact, Haettenschweiler, 'Arial Narrow', sans-serif madurai;
+  font-style: italic;
+  font-weight: 400;
+  line-height: 1px;
+  color: #5B5B5B;
+}
+
+h2.card-title {
+  font-size: 14px;
+  /* Ganti dengan ukuran font yang diinginkan */
+  font-family: inter;
+  font-weight: 700;
+  margin-bottom: 13px;
+  color: #5B5B5B;
+}
+
+.c-log {
+  border-radius: 3rem;
+  padding-top: 3.5rem;
+}
+
+.gambar {
+  width: 125px;
+  height: auto;
+  position: absolute;
+  top: 31.5%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 2;
+}
+
+.small-image {
+  width: 100px;
+  height: auto;
+  margin-top: 10px;
+  margin-left: 65px;
+  margin-right: 60px;
+  margin-bottom: 1px;
+}
+
+.bottom-sentence {
+  margin-top: 20px;
+  color: #555;
+  /* Warna teks sesuaikan dengan kebutuhan Anda */
+}
+
+.card-login {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  word-wrap: break-word;
+  background-color: #FFFFFF;
+  background-clip: border-box;
+  border: 1px solid rgba(0, 0, 0, 0.125);
+  border-radius: 34px;
+  margin-top: 13.2rem;
+  margin-bottom: 20px;
+  box-shadow: 10px 10px 30px rgba(0, 0, 0, 0.5);
+  border-radius: 3rem;
+}
+
+.br-1{
+  border-radius: 1rem;
+}
+
+.br-2{
+  border-radius: 2rem;
+}
+
+.form1{
+  background-color: #D7CDCD;
+  color: #FFFFFF;
+  font-family: Impact, Haettenschweiler, 'Arial Narrow', sans-serif madurai;
+  border-color: #D7CDCD;
+}
